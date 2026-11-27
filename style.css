@@ -943,6 +943,118 @@ body {
 }
 
 
+/* ABOUT ME - MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    /* Navigation */
+    .nav {
+        padding: 20px;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .nav .logo {
+        font-size: 1.5rem;
+    }
+
+    .nav .links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .nav a {
+        margin-left: 0;
+        font-size: 0.9rem;
+    }
+
+    /* Image slideshow */
+    .about-hero {
+        position: relative;
+        height: 220px;
+        width: 100%;
+        overflow: hidden;
+    }
+
+    .image-track {
+        position: absolute;
+        top: 0;
+        left: 0;
+        height: 220px;
+    }
+
+    .image-wrapper {
+        height: 220px;
+    }
+
+    .image-wrapper img {
+        height: 220px;
+        width: 220px;
+    }
+
+    /* Title over slideshow */
+    .author-overlay {
+        position: absolute;
+        inset: 0;
+        padding: 0 15px 20px;
+        align-items: flex-end;
+        justify-content: center;
+    }
+
+    .author-overlay h1 {
+        font-size: clamp(2.5rem, 9vw, 3.5rem);
+        text-align: center;
+        margin: 0;
+    }
+
+    /* Author introduction */
+    .author-intro {
+        margin-top: 0;
+        padding: 35px 25px 70px;
+        align-items: center;
+    }
+
+    .author-intro p {
+        font-size: 1rem;
+        line-height: 1.7;
+        max-width: 100%;
+        margin-top: 20px;
+        margin-bottom: 15px;
+    }
+
+    /* Mission button */
+    .mission-button {
+        font-size: 1.1rem;
+        padding: 13px 30px;
+        text-align: center;
+        margin-top: 25px;
+    }
+}
+
+/* Smaller phones */
+@media (max-width: 400px) {
+
+    .nav .links {
+        gap: 10px;
+    }
+
+    .nav a {
+        font-size: 0.82rem;
+    }
+
+    .author-intro {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .author-overlay h1 {
+        font-size: 2.4rem;
+    }
+
+}
+
 
 
 
