@@ -1766,3 +1766,547 @@ body {
     }
 
 }
+
+
+
+/* =========================================================
+   THE REWIRED MIND
+   FULL RESPONSIVE DESIGN
+   Desktop | Tablet | Mobile
+========================================================= */
+
+
+/* GLOBAL RESPONSIVE FIXES */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    width: 100%;
+    margin: 0;
+}
+
+img,
+video,
+iframe {
+    max-width: 100%;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 900px) {
+
+    /* NAVIGATION */
+
+    .nav {
+        padding: 25px 30px;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .nav .logo {
+        font-size: 1.5rem;
+    }
+
+    .nav .links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: 15px;
+    }
+
+    .nav .links a {
+        margin-left: 0;
+        font-size: 1rem;
+    }
+
+
+    /* HOMEPAGE HERO */
+
+    .hero {
+        height: auto;
+        min-height: 0;
+    }
+
+    .hero-text {
+        padding: 40px 35px;
+    }
+
+    .hero h1 {
+        font-size: clamp(2.3rem, 5vw, 3.2rem);
+    }
+
+    .blurb {
+        font-size: 1rem;
+        line-height: 1.7;
+    }
+
+
+    /* EXPLORE */
+
+    .explore {
+        padding: 0 35px 100px;
+    }
+
+    .explore-cards {
+        gap: 35px;
+    }
+
+    .explore-card {
+        width: min(300px, 100%);
+    }
+
+
+    /* ABOUT ME */
+
+    .author-intro {
+        padding: 120px 10%;
+    }
+
+    .author-overlay {
+        padding-bottom: 0;
+        align-items: center;
+    }
+
+    .author-overlay h1 {
+        font-size: clamp(2.5rem, 6vw, 4rem);
+        text-align: center;
+    }
+
+
+    /* MISSION */
+
+    .mission-text {
+        padding: 40px 35px;
+    }
+
+    .mission h1 {
+        font-size: 3rem;
+    }
+
+    .mission-text p {
+        font-size: 1rem;
+    }
+
+
+    /* BLOG */
+
+    .blog-section {
+        padding: 60px 35px 100px;
+    }
+
+    .blog-header h2 {
+        font-size: 2.8rem;
+    }
+
+    .blog-card {
+        flex: 0 0 320px;
+    }
+
+
+    /* ARTICLES */
+
+    .article-container {
+        max-width: 100%;
+        padding: 40px 55px 100px;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE PHONES
+========================================================= */
+
+@media (max-width: 600px) {
+
+
+    /* NAVIGATION */
+
+    .nav {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 22px 15px;
+        gap: 18px;
+    }
+
+    .nav .logo {
+        font-size: 1.5rem;
+        text-align: center;
+    }
+
+    .nav .links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 18px;
+        width: 100%;
+    }
+
+    .nav .links a {
+        margin: 0;
+        font-size: 0.9rem;
+    }
+
+
+    /* HOMEPAGE HERO */
+
+    .hero {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .hero-text {
+        width: 100%;
+        padding: 45px 25px;
+    }
+
+    .hero h1 {
+        font-size: clamp(2.3rem, 10vw, 3.5rem);
+        line-height: 1.15;
+        margin-top: 0;
+        margin-bottom: 20px;
+    }
+
+    .blurb {
+        font-size: 1rem;
+        line-height: 1.7;
+        margin-bottom: 25px;
+    }
+
+    .button {
+        padding: 15px 35px;
+        font-size: 1rem;
+    }
+
+    .hero-image {
+        width: 100%;
+        height: 350px;
+    }
+
+    .hero-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+
+    /* EXPLORE SECTION */
+
+    .explore {
+        padding: 0 22px 75px;
+    }
+
+    .explore-line {
+        width: 100%;
+        max-width: 100%;
+        height: 45px;
+        margin-bottom: 45px;
+    }
+
+    .explore-header {
+        margin-bottom: 45px;
+    }
+
+    .explore-header h2 {
+        font-size: 2.3rem;
+    }
+
+    .explore-cards {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .explore-card {
+        width: min(100%, 320px);
+    }
+
+    .image-arch {
+        height: 350px;
+    }
+
+    .card-content {
+        height: auto;
+        min-height: 180px;
+        padding: 25px 20px;
+    }
+
+
+    /* ABOUT ME */
+
+    .author-hero {
+        height: 180px;
+    }
+
+    .image-wrapper {
+        height: 180px;
+    }
+
+    .image-wrapper img {
+        width: 180px;
+        height: 180px;
+    }
+
+    .author-overlay {
+        padding: 0 15px;
+        align-items: center;
+    }
+
+    .author-overlay h1 {
+        font-size: 2.5rem;
+        text-align: center;
+    }
+
+    .author-intro {
+        padding: 55px 25px;
+        margin-top: 0;
+    }
+
+    .author-intro p {
+        font-size: 1rem;
+        line-height: 1.7;
+        margin-top: 20px;
+    }
+
+    .mission-button {
+        font-size: 1.1rem;
+        padding: 13px 30px;
+    }
+
+
+    /* MISSION */
+
+    .mission {
+        flex-direction: column;
+        min-height: 0;
+    }
+
+    .mission-text {
+        width: 100%;
+        padding: 45px 25px;
+    }
+
+    .mission h1 {
+        font-size: 2.8rem;
+        line-height: 1.15;
+        margin-bottom: 25px;
+    }
+
+    .mission-text p {
+        font-size: 1rem;
+        line-height: 1.7;
+    }
+
+    .mission-image {
+        width: 100%;
+        height: 350px;
+        margin-bottom: 0;
+    }
+
+    .mission-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+
+    /* BLOG PAGE */
+
+    .blog-section {
+        padding: 45px 22px 75px;
+    }
+
+    .blog-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .blog-header h2 {
+        font-size: 2.4rem;
+    }
+
+    .blog-slider {
+        gap: 18px;
+    }
+
+    .blog-card {
+        flex: 0 0 82vw;
+        max-width: 340px;
+    }
+
+    .blog-card img {
+        height: 350px;
+        width: 100%;
+        object-fit: cover;
+    }
+
+    .blog-card h3 {
+        font-size: 1.3rem;
+    }
+
+
+    /* PODCAST PAGE */
+
+    .podcast-hero {
+        padding: 65px 25px;
+        min-height: auto;
+    }
+
+    .podcast-hero h1 {
+        font-size: clamp(2.5rem, 10vw, 3.5rem);
+    }
+
+    .podcast-intro {
+        font-size: 1rem;
+        line-height: 1.7;
+    }
+
+    .featured-podcast,
+    .episodes-section {
+        padding: 55px 22px;
+    }
+
+    .featured-podcast {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .episodes-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .podcast-details {
+        padding: 22px;
+    }
+
+    .podcast-details h3 {
+        font-size: 1.5rem;
+    }
+
+    .episodes-heading h2 {
+        font-size: 2.4rem;
+    }
+
+
+    /* BLOG ARTICLES */
+
+    .article-container {
+        width: 100%;
+        max-width: 100%;
+        padding: 35px 23px 70px;
+        margin: 0;
+    }
+
+    .article-date {
+        padding-top: 25px;
+        margin-bottom: 25px;
+    }
+
+    .article-title {
+        font-size: clamp(2.3rem, 9vw, 3rem);
+        line-height: 1.15;
+        padding-bottom: 20px;
+    }
+
+    .article-section {
+        margin-bottom: 50px;
+    }
+
+    .article-section h2 {
+        font-size: 1.9rem;
+        line-height: 1.25;
+        margin-bottom: 22px;
+    }
+
+    .article-section h3 {
+        font-size: 1.4rem;
+        margin: 30px 0 15px;
+    }
+
+    .article-section p {
+        font-size: 1rem;
+        line-height: 1.75;
+        margin-bottom: 20px;
+    }
+
+    .article-section ul {
+        padding-left: 22px;
+    }
+
+    .references-section {
+        margin-top: 65px;
+        padding-top: 35px;
+    }
+
+    .references-section h2 {
+        font-size: 2rem;
+    }
+
+    .references-section p {
+        font-size: 0.85rem;
+        overflow-wrap: anywhere;
+    }
+
+    .back-to-blog {
+        margin-top: 45px;
+    }
+
+    .back-to-blog a {
+        font-size: 1.3rem;
+    }
+
+
+    /* FOOTER */
+
+    .site-footer {
+        padding: 28px 15px;
+    }
+
+}
+
+
+/* =========================================================
+   VERY SMALL PHONES
+========================================================= */
+
+@media (max-width: 380px) {
+
+    .nav .logo {
+        font-size: 1.3rem;
+    }
+
+    .nav .links a {
+        font-size: 0.8rem;
+    }
+
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .mission h1 {
+        font-size: 2.4rem;
+    }
+
+    .article-title {
+        font-size: 2.2rem;
+    }
+
+    .article-container {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+}
