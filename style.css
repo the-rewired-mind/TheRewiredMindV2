@@ -1580,371 +1580,13 @@ body {
 
 
 
-/* =========================================================
-   BLOG POST 1
-   WHAT IS MINDFULNESS?
-========================================================= */
 
-.article-page {
-    background: #C9DDE5;
-    color: #1F2A44;
-    margin: 0;
-    padding: 0;
-}
 
 
-/* =========================================================
-   ARTICLE CONTAINER
-========================================================= */
-
-.article-container {
-    width: 100%;
-    max-width: 1150px;
-    margin: 0 auto;
-    padding: 20px 150px 200px;
-}
-
-
-/* =========================================================
-   DATE
-========================================================= */
-
-.article-date {
-    padding-top: 80px;
-    font-family: Arial, sans-serif;
-    font-size: 0.95rem;
-    font-weight: 400;
-    color: #1F2A44;
-    margin: 0 0 45px 0;
-    padding-bottom: 15px;
-}
-
-
-/* =========================================================
-   MAIN ARTICLE TITLE
-========================================================= */
-
-.article-title {
-    font-family: "Playfair Display", serif;
-    font-size: clamp(3.5rem, 6vw, 5.5rem);
-    font-weight: 700;
-    line-height: 1.05;
-    color: #1F2A44;
-    margin: 0 0 25px 0;
-    padding-bottom: 30px;
-}
-
-
-/* =========================================================
-   ARTICLE SECTIONS
-========================================================= */
-
-.article-section {
-    margin-bottom: 80px;
-}
-
-
-/* =========================================================
-   SECTION HEADINGS
-========================================================= */
-
-.article-section h2 {
-    font-family: "Playfair Display", serif;
-    font-size: clamp(2rem, 3.5vw, 3rem);
-    font-weight: 700;
-    line-height: 1.2;
-    color: #1F2A44;
-    margin: 0 0 35px 0;
-    padding-bottom: 15px;
-}
-
-
-/* =========================================================
-   SMALLER HEADINGS
-========================================================= */
-
-.article-section h3 {
-    font-family: "Playfair Display", serif;
-    font-size: 1.65rem;
-    font-weight: 700;
-    line-height: 1.3;
-    color: #1F2A44;
-    margin: 45px 0 18px 0;
-    padding-bottom: 15px;
-}
-
-
-/* =========================================================
-   BODY TEXT
-========================================================= */
-
-.article-section p {
-    font-family: Arial, sans-serif;
-    font-size: 1.3rem;
-    font-weight: 400;
-    line-height: 1.75;
-    color: #1F2A44;
-    margin: 0 0 24px 0;
-}
-
-
-/* =========================================================
-   REFERENCES
-========================================================= */
-
-.references-section {
-    margin-top: 100px;
-    padding-top: 55px;
-    border-top: 1px solid rgba(243, 237, 226, 0.5);
-}
-
-.references-section h2 {
-    font-family: "Playfair Display", serif;
-    font-size: 2.5rem;
-    font-weight: 700;
-    color: #1F2A44;
-    margin: 0 0 35px 0;
-}
-
-.references-section p {
-    font-family: Arial, sans-serif;
-    font-size: 0.9rem;
-    line-height: 1.7;
-    color: #1F2A44;
-    margin-bottom: 25px;
-}
-
-.references-section a {
-    color: #1F2A44;
-    text-decoration: underline;
-    text-underline-offset: 3px;
-    transition: opacity 0.2s ease;
-}
-
-.references-section a:hover {
-    opacity: 0.7;
-}
-
-
-/* =========================================================
-   BACK TO BLOG
-========================================================= */
-
-.back-to-blog {
-    margin-top: 70px;
-    padding-top: 35px;
-    border-top: 1px solid rgba(243, 237, 226, 0.5);
-}
-
-.back-to-blog a {
-    font-family: "Playfair Display", serif;
-    font-size: 1.65rem;
-    font-weight: 700;
-    line-height: 1.3;
-    color: #1F2A44;
-    text-decoration: none;
-    letter-spacing: 1px;
-    transition: opacity 0.25s ease;
-}
-
-.back-to-blog a:hover {
-    opacity: 0.65;
-}
-
-
-/* =========================================================
-   BLOG POST 2
-   THE BENEFITS OF MINDFULNESS: AN OVERVIEW
-========================================================= */
-
-.article-page {
-    background: #C9DDE5;
-    color: #1F2A44;
-    margin: 0;
-    padding: 0;
-}
-
-
-/* =========================================================
-   ARTICLE CONTAINER
-========================================================= */
-
-.article-container {
-    width: 100%;
-    max-width: 1150px;
-    margin: 0 auto;
-    padding: 20px 150px 200px;
-}
-
-
-/* =========================================================
-   DATE
-========================================================= */
-
-.article-date {
-    padding-top: 80px;
-    font-family: Arial, sans-serif;
-    font-size: 0.95rem;
-    font-weight: 400;
-    color: #1F2A44;
-    margin: 0 0 45px 0;
-    padding-bottom: 15px;
-}
-
-
-/* =========================================================
-   MAIN ARTICLE TITLE
-========================================================= */
-
-.article-title {
-    font-family: "Playfair Display", serif;
-    font-size: clamp(3.5rem, 6vw, 5.5rem);
-    font-weight: 700;
-    line-height: 1.05;
-    color: #1F2A44;
-    margin: 0 0 25px 0;
-    padding-bottom: 30px;
-}
-
-
-/* =========================================================
-   ARTICLE SECTIONS
-========================================================= */
-
-.article-section {
-    margin-bottom: 80px;
-}
-
-
-/* =========================================================
-   SECTION HEADINGS
-========================================================= */
-
-.article-section h2 {
-    font-family: "Playfair Display", serif;
-    font-size: clamp(2rem, 3.5vw, 3rem);
-    font-weight: 700;
-    line-height: 1.2;
-    color: #1F2A44;
-    margin: 0 0 35px 0;
-    padding-bottom: 15px;
-}
-
-
-/* =========================================================
-   SMALLER HEADINGS
-========================================================= */
-
-.article-section h3 {
-    font-family: "Playfair Display", serif;
-    font-size: 1.65rem;
-    font-weight: 700;
-    line-height: 1.3;
-    color: #1F2A44;
-    margin: 45px 0 18px 0;
-    padding-bottom: 15px;
-}
-
-
-/* =========================================================
-   BODY TEXT
-========================================================= */
-
-.article-section p {
-    font-family: Arial, sans-serif;
-    font-size: 1.3rem;
-    font-weight: 400;
-    line-height: 1.75;
-    color: #1F2A44;
-    margin: 0 0 24px 0;
-}
-
-
-/* =========================================================
-   BULLET POINTS
-========================================================= */
-
-.article-section ul {
-    font-family: Arial, sans-serif;
-    font-size: 1.3rem;
-    font-weight: 400;
-    line-height: 1.75;
-    color: #1F2A44;
-    margin: 0 0 24px 0;
-    padding-left: 35px;
-}
-
-.article-section li {
-    margin-bottom: 8px;
-    padding-left: 5px;
-}
-
-
-/* =========================================================
-   REFERENCES
-========================================================= */
-
-.references-section {
-    margin-top: 100px;
-    padding-top: 55px;
-    border-top: 1px solid rgba(243, 237, 226, 0.5);
-}
-
-.references-section h2 {
-    font-family: "Playfair Display", serif;
-    font-size: 2.5rem;
-    font-weight: 700;
-    color: #1F2A44;
-    margin: 0 0 35px 0;
-}
-
-.references-section p {
-    font-family: Arial, sans-serif;
-    font-size: 0.9rem;
-    line-height: 1.7;
-    color: #1F2A44;
-    margin-bottom: 25px;
-}
-
-.references-section a {
-    color: #1F2A44;
-    text-decoration: underline;
-    text-underline-offset: 3px;
-    transition: opacity 0.2s ease;
-}
-
-.references-section a:hover {
-    opacity: 0.7;
-}
-
-
-/* =========================================================
-   BACK TO BLOG
-========================================================= */
-
-.back-to-blog {
-    margin-top: 70px;
-    padding-top: 35px;
-    border-top: 1px solid rgba(243, 237, 226, 0.5);
-}
-
-.back-to-blog a {
-    font-family: "Playfair Display", serif;
-    font-size: 1.65rem;
-    font-weight: 700;
-    line-height: 1.3;
-    color: #1F2A44;
-    text-decoration: none;
-    letter-spacing: 1px;
-    transition: opacity 0.25s ease;
-}
-
-.back-to-blog a:hover {
-    opacity: 0.65;
-}
-
-
-/* MIND OVER MOOD ARTICLE */
+/* =================================
+   SHARED BLOG ARTICLE STYLES
+   THE REWIRED MIND
+================================= */
 
 /* PAGE */
 
@@ -1969,13 +1611,12 @@ body {
 }
 
 
-/* ARTICLE DATE */
+/* DATE */
 
 .article-date {
     padding-top: 80px;
     padding-bottom: 15px;
     margin-bottom: 45px;
-
     font-family: Arial, sans-serif;
     font-size: 0.95rem;
     color: #1F2A44;
@@ -1990,7 +1631,6 @@ body {
     font-weight: 700;
     line-height: 1.05;
     color: #1F2A44;
-
     margin-top: 0;
     margin-bottom: 65px;
 }
@@ -2011,7 +1651,6 @@ body {
     font-weight: 700;
     line-height: 1.2;
     color: #1F2A44;
-
     margin-bottom: 35px;
     padding-bottom: 15px;
 }
@@ -2025,7 +1664,6 @@ body {
     font-weight: 700;
     line-height: 1.3;
     color: #1F2A44;
-
     margin-top: 45px;
     margin-bottom: 18px;
     padding-bottom: 15px;
@@ -2039,12 +1677,11 @@ body {
     font-size: 1.3rem;
     line-height: 1.75;
     color: #1F2A44;
-
     margin-bottom: 24px;
 }
 
 
-/* ORDERED AND UNORDERED LISTS */
+/* LISTS */
 
 .article-section ul,
 .article-section ol {
@@ -2052,7 +1689,6 @@ body {
     font-size: 1.3rem;
     line-height: 1.75;
     color: #1F2A44;
-
     padding-left: 35px;
     margin-top: 20px;
     margin-bottom: 30px;
@@ -2064,27 +1700,11 @@ body {
 }
 
 
-/* THERAPY ACRONYM LIST */
-
-.therapy-list {
-    padding-left: 35px;
-}
-
-.therapy-list li {
-    margin-bottom: 45px;
-}
-
-.therapy-list h3 {
-    margin-top: 35px;
-}
-
-
 /* REFERENCES */
 
 .references-section {
     margin-top: 100px;
     padding-top: 55px;
-
     border-top: 1px solid rgba(243, 237, 226, 0.5);
 }
 
@@ -2093,7 +1713,6 @@ body {
     font-size: 2.5rem;
     font-weight: 700;
     color: #1F2A44;
-
     margin-bottom: 35px;
 }
 
@@ -2102,28 +1721,17 @@ body {
     font-size: 0.9rem;
     line-height: 1.7;
     color: #1F2A44;
-
     margin-bottom: 25px;
 }
 
-.references-section a {
+.references-section a,
+.article-section a {
     color: #1F2A44;
     text-decoration: underline;
     overflow-wrap: anywhere;
 }
 
-.references-section a:hover {
-    opacity: 0.7;
-}
-
-
-/* LINKS WITHIN ARTICLE TEXT */
-
-.article-section a {
-    color: #1F2A44;
-    text-decoration: underline;
-}
-
+.references-section a:hover,
 .article-section a:hover {
     opacity: 0.7;
 }
@@ -2134,7 +1742,6 @@ body {
 .back-to-blog {
     margin-top: 70px;
     padding-top: 35px;
-
     border-top: 1px solid rgba(243, 237, 226, 0.5);
 }
 
@@ -2143,7 +1750,6 @@ body {
     font-size: 1.65rem;
     font-weight: 700;
     color: #1F2A44;
-
     text-decoration: none;
     letter-spacing: 1px;
     transition: opacity 0.3s ease;
@@ -2154,7 +1760,9 @@ body {
 }
 
 
-/* MOBILE RESPONSIVENESS */
+/* =================================
+   MOBILE RESPONSIVENESS
+================================= */
 
 @media (max-width: 768px) {
 
@@ -2200,10 +1808,6 @@ body {
         padding-left: 28px;
     }
 
-    .therapy-list li {
-        margin-bottom: 35px;
-    }
-
     .references-section {
         margin-top: 65px;
         padding-top: 35px;
@@ -2215,7 +1819,6 @@ body {
 
     .references-section p {
         font-size: 0.85rem;
-        overflow-wrap: anywhere;
     }
 
     .back-to-blog {
@@ -2251,6 +1854,7 @@ body {
     }
 
 }
+
 
 
 /* =========================================================
