@@ -431,19 +431,19 @@ body {
     background-color: #f3ede2;
     color: #6F4E37;
     padding: 110px 12%;
-    text-align: center;
+    text-align: left;
 }
 
 .brain-rewired h2 {
     font-family: 'Playfair Display', serif;
-    font-size: clamp(3rem, 5vw, 5rem);
-    font-weight: normal;
+    font-size: 4rem;
+    font-weight:700;
     margin-bottom: 30px;
 }
 
 .brain-rewired-intro {
     font-family: Arial, sans-serif;
-    font-size: 1.2rem;
+    font-size: 1.4rem;
     line-height: 1.7;
     margin-bottom: 55px;
 }
@@ -454,6 +454,7 @@ body {
     line-height: 1.6;
     max-width: 1000px;
     margin: 0 auto;
+    text-align: left;
 }
 
 /* MOBILE RESPONSIVENESS */
