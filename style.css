@@ -330,7 +330,7 @@ body {
 /* Arch Shape */
 
  .image-arch {
-    height: 420px;           /* Choose the height you want */
+    height: 420px;           
     overflow: hidden;
     border-radius: 220px 220px 0 0;
 }
@@ -430,8 +430,6 @@ body {
 .brain-rewired {
     background-color: #f3ede2;
     color: #6F4E37;
-    padding: 110px 12%;
-    text-align: left;
 }
 
 .brain-rewired h2 {
@@ -439,6 +437,7 @@ body {
     font-size: 4rem;
     font-weight:700;
     margin-bottom: 30px;
+    text-align: left;
 }
 
 .brain-rewired-intro {
@@ -446,15 +445,17 @@ body {
     font-size: 1.4rem;
     line-height: 1.7;
     margin-bottom: 55px;
+    text-align: left;
 }
 
 .brain-rewired-question {
     font-family: 'Playfair Display', serif;
     font-size: clamp(1.7rem, 2.8vw, 2.5rem);
+    font-weight:700;
     line-height: 1.6;
     max-width: 1000px;
     margin: 0 auto;
-    text-align: left;
+    text-align: center;
 }
 
 /* MOBILE RESPONSIVENESS */
