@@ -237,20 +237,6 @@ body {
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 /* ========================================= */
 /* EXPLORE SECTION */
 /* ========================================= */
@@ -437,6 +423,63 @@ body {
     }
 
 }
+
+
+/* THE BRAIN, REWIRED SECTION */
+
+.brain-rewired {
+    background-color: #f3ede2;
+    color: #6F4E37;
+    padding: 110px 12%;
+    text-align: center;
+}
+
+.brain-rewired h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(3rem, 5vw, 5rem);
+    font-weight: normal;
+    margin-bottom: 30px;
+}
+
+.brain-rewired-intro {
+    font-family: Arial, sans-serif;
+    font-size: 1.2rem;
+    line-height: 1.7;
+    margin-bottom: 55px;
+}
+
+.brain-rewired-question {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.7rem, 2.8vw, 2.5rem);
+    line-height: 1.6;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .brain-rewired {
+        padding: 75px 8%;
+    }
+
+    .brain-rewired h2 {
+        margin-bottom: 22px;
+    }
+
+    .brain-rewired-intro {
+        font-size: 1rem;
+        margin-bottom: 35px;
+    }
+
+    .brain-rewired-question {
+        font-size: 1.5rem;
+        line-height: 1.5;
+    }
+}
+
+
 
 /* =========================================================
    PODCAST PAGE
