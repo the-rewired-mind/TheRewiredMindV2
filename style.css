@@ -437,7 +437,7 @@ body {
     font-family: 'Playfair Display', serif;
     font-size: 4rem;
     font-weight:700;
-    margin-bottom: 30px;
+    margin-bottom: 20px;
     padding-left:90px;
     padding-top: 40px;
     text-align: left;
@@ -454,12 +454,12 @@ body {
 
 .brain-rewired-question {
     font-family: 'Playfair Display', serif;
-    font-size: 1.5rem;
+    font-size: 1.8rem;
     font-weight:710;
     line-height: 1.6;
     max-width: 1000px;
     margin: 0 auto;
-    text-align: center;
+    text-align: left;
     padding-bottom: 100px; 
 }
 
