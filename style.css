@@ -460,7 +460,7 @@ body {
     max-width: 1000px;
     margin: 0 auto;
     text-align: left;
-    padding-bottom: 100px; 
+    padding-bottom: 50px; 
 }
 
 /* MOBILE RESPONSIVENESS */
@@ -484,6 +484,42 @@ body {
         font-size: 1.5rem;
         line-height: 1.5;
     }
+}
+
+/* BUTTON */
+
+.button{
+
+    display:inline-block;
+
+    width:fit-content;
+
+    background:#1F2A44;
+
+    color: #e2d8c7;
+
+    text-decoration:none;
+
+    padding:20px 60px;
+
+    border-radius:999px;
+
+    transition:.25s;
+
+    font-family:'Playfair Display',serif;
+   
+    text-align: left;
+    padding-bottom: 100px; 
+
+}
+
+
+.button:hover{
+
+    background:#b7cdd4;
+
+    transform:translateY(-2px);
+
 }
 
 
